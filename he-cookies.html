@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- seo-sec -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'sha256-lFgpoMKIuvyOnovT73ydDZePBugBy+plNXQab1iACGU='; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'sha256-lFgpoMKIuvyOnovT73ydDZePBugBy+plNXQab1iACGU='; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://mrc-group.net/he-cookies.html">
 <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -23,9 +23,8 @@
 <link rel="alternate" hreflang="en" href="https://mrc-group.net/cookies.html">
 <link rel="alternate" hreflang="he" href="https://mrc-group.net/he-cookies.html">
 <link rel="alternate" hreflang="x-default" href="https://mrc-group.net/cookies.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <style>
 :root{
   --navy:#0A2348; --navy-2:#102F5E; --blue:#1F3C88; --teal:#2A8DB4;
@@ -349,7 +348,7 @@ html[dir="rtl"] .menu-btn{margin-left:0;margin-right:auto}
 <h2>עוגיות באתר זה</h2>
 <p>האתר אינו מציב עוגיות משלו. איננו משתמשים בכלי ניתוח, פרסום, פיקסלי מעקב או תוספים של רשתות חברתיות.</p>
 <h2>שירותי צד שלישי</h2>
-<p>הגופן של האתר נטען מ-<span lang="en">Google Fonts</span>, והאתר מאוחסן ב-<span lang="en">GitHub Pages</span>. שירותים אלה מקבלים מידע טכני כמו כתובת IP לצורך הגשת התוכן, אך אינם מציבים עוגיות דרך האתר.</p>
+<p>האתר מאוחסן ב-<span lang="en">GitHub Pages</span>, והגופנים נטענים מהאתר עצמו. <span lang="en">GitHub</span> מקבלת מידע טכני כמו כתובת IP לצורך הגשת התוכן, אך אינה מציבה עוגיות דרך האתר.</p>
 <p>בעמוד המיקומים ובעמודי החברות אפשר להציג מפה של <span lang="en">Google Maps</span>. המפה אינה נטענת עד שתלחצו על "הצגת מפה". לאחר הלחיצה, גוגל עשויה להציב עוגיות משלה בתוך המפה, בהתאם ל<a href="https://policies.google.com/technologies/cookies?hl=iw" target="_blank" rel="noopener">מדיניות העוגיות של גוגל</a>. טופס יצירת הקשר מועבר באמצעות <span lang="en">FormSubmit</span>, שאינו מציב עוגיות באתר. לפרטים ראו את <a href="he-privacy.html">מדיניות הפרטיות</a>.</p>
 <p>במעבר לאתר של אחת מחברות הקבוצה או לאתר חיצוני אחר, חלה מדיניות העוגיות של אותו אתר.</p>
 <h2 id="settings">הגדרות עוגיות</h2>
