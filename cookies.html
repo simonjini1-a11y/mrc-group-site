@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- seo-sec -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'sha256-lFgpoMKIuvyOnovT73ydDZePBugBy+plNXQab1iACGU='; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'sha256-lFgpoMKIuvyOnovT73ydDZePBugBy+plNXQab1iACGU='; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://mrc-group.net/cookies.html">
 <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -23,9 +23,8 @@
 <link rel="alternate" hreflang="en" href="https://mrc-group.net/cookies.html">
 <link rel="alternate" hreflang="he" href="https://mrc-group.net/he-cookies.html">
 <link rel="alternate" hreflang="x-default" href="https://mrc-group.net/cookies.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <style>
 :root{
   --navy:#0A2348; --navy-2:#102F5E; --blue:#1F3C88; --teal:#2A8DB4;
@@ -322,7 +321,7 @@ footer.site-footer .ft-bottom ul{display:flex;flex-wrap:wrap;gap:22px;list-style
 <h2>Cookies On This Website</h2>
 <p>This website does not set any cookies of its own. We do not use analytics, advertising, tracking pixels or social media plugins.</p>
 <h2>Third-Party Services</h2>
-<p>The website loads its typeface from Google Fonts and is hosted on GitHub Pages. These services receive technical information such as your IP address in order to deliver the content, but they do not place cookies through this website.</p>
+<p>The website is hosted on GitHub Pages, and its fonts are served from the website itself. GitHub receives technical information such as your IP address in order to deliver the content, but does not place cookies through this website.</p>
 <p>The Locations and company pages offer a map from Google Maps. The map is not loaded until you click "Show Map". Once you do, Google may set its own cookies within the map, under Google's own <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener">cookie policy</a>. The contact form is delivered by FormSubmit, which does not set cookies on this website. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
 <p>When you follow a link to one of our operating companies or another external website, that website's own cookie policy applies.</p>
 <h2 id="settings">Cookie Settings</h2>

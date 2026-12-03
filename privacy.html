@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- seo-sec -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'sha256-lFgpoMKIuvyOnovT73ydDZePBugBy+plNXQab1iACGU='; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'sha256-lFgpoMKIuvyOnovT73ydDZePBugBy+plNXQab1iACGU='; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://mrc-group.net/privacy.html">
 <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -23,9 +23,8 @@
 <link rel="alternate" hreflang="en" href="https://mrc-group.net/privacy.html">
 <link rel="alternate" hreflang="he" href="https://mrc-group.net/he-privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://mrc-group.net/privacy.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <style>
 :root{
   --navy:#0A2348; --navy-2:#102F5E; --blue:#1F3C88; --teal:#2A8DB4;
@@ -332,7 +331,6 @@ footer.site-footer .ft-bottom ul{display:flex;flex-wrap:wrap;gap:22px;list-style
 <div class="tablewrap" tabindex="0" role="region" aria-label="Service Providers"><table>
 <tr><th>Provider</th><th>Purpose</th><th>Information processed</th></tr>
 <tr><td>GitHub, Inc. (GitHub Pages)</td><td>Hosting the website</td><td>IP address and technical request data, used by GitHub for security and to deliver the site</td></tr>
-<tr><td>Google LLC (Google Fonts)</td><td>Displaying the website's typeface</td><td>IP address and browser information sent to Google's servers when the font loads</td></tr>
 <tr><td>Google LLC (Google Maps)</td><td>Showing a map on the Locations and company pages, only after you click "Show Map"</td><td>IP address and browser information sent to Google when you open a map; Google may set its own cookies inside the map</td></tr>
 <tr><td>FormSubmit (formsubmit.co)</td><td>Delivering messages sent through our contact form to info@mrc-group.net</td><td>The details you enter in the form and any file you attach</td></tr>
 </table></div>
