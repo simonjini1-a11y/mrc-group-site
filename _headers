@@ -1,0 +1,16 @@
+# Cloudflare Pages response headers. GitHub Pages ignores this file (Jekyll skips files starting with "_").
+# Per-page CSP stays in each page's <meta>; this only adds headers a <meta> tag cannot set.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/images/*
+  Cache-Control: public, max-age=2592000
+/certificates/*
+  Cache-Control: public, max-age=2592000
