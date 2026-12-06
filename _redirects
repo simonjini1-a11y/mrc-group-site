@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects. GitHub Pages ignores this file.
+# Internal notes are kept in the repo but never served.
+/CLAUDE.md / 302
+/README.md / 302
+/_config.yml / 302
+/CNAME / 302
