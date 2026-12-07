@@ -15,3 +15,5 @@ GitHub Pages from the `main` branch, custom domain set in `CNAME`. A merge to `m
 
 ## Editing
 Every page exists in two languages. When you change an English page, update its Hebrew twin (`page.html` ↔ `he-page.html`), and add new pages to `sitemap.xml`.
+
+Working instructions for this site are kept privately in mrc-automation-center/docs/sites/.
