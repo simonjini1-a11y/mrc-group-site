@@ -40,7 +40,7 @@ GitHub Pages from the `main` branch, custom domain set in `CNAME`. A merge to `m
 
 Every page exists in two languages. When you change an English page, update its Hebrew twin (`page.html` ↔ `he-page.html`), and add new pages to `sitemap.xml`.
 
-Working instructions for this site are kept privately in mrc-automation-center/docs/sites/.
+Working instructions for this site are kept in a private internal location.
 
 ## Note
 
@@ -48,4 +48,4 @@ This repository is the live production source for MRC Group's public website —
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The MIT license applies to the site's code (HTML/CSS/JS structure and tooling); MRC Group's branding, trademarks, and written/visual content remain the property of MRC Group.
+All rights reserved. This is proprietary source code belonging to MRC Group (M.R.C. Ltd-Laboratory Equipment); it is not licensed for reuse, redistribution, or derivative works.
