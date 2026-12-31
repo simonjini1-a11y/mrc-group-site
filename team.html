@@ -332,6 +332,14 @@ footer.site-footer .ft-bottom ul{display:flex;flex-wrap:wrap;gap:22px;list-style
 .org .cols{grid-template-columns:repeat(6,minmax(0,1fr))}
 .col.munro{grid-column:span 2}
 .cols::before{left:calc((100% - 100px)/12);right:calc((100% - 100px)/12)}
+.org .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+.org .col.meteo,.org .col.munro{grid-column:span 1}
+.org .cols::before{left:12%;right:12%}
+.org .cto-row{display:flex;justify-content:center;position:relative;padding:40px 0 36px}
+.org .cto-row::after{content:"";position:absolute;left:50%;bottom:0;width:2px;height:36px;background:var(--ln)}
+.org .cto-row .cto-exec{width:230px;--c:var(--mrc)}
+.org .cto-row .cto-exec::before{display:none}
+.org .cto-row .cap strong{font-size:1.08rem}
 .org .ini.ph{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#fff),color-mix(in srgb,var(--c) 55%,#fff))}
 .org .ini.ph svg{width:46%;height:auto;fill:rgba(255,255,255,.92)}
 .cap .deg{font-weight:600;color:#2A8DB4;font-size:.85em}
@@ -409,6 +417,8 @@ footer.site-footer .ft-bottom ul{display:flex;flex-wrap:wrap;gap:22px;list-style
   .org .col .execs{margin-bottom:16px}
   .org .cols::before,.org .exec::before,.org .owners::after{display:none!important}
   .org .owners{padding-bottom:36px!important}
+  .org .cto-row{padding:24px 0!important}
+  .org .cto-row::after{display:none!important}
 }
 @media (max-width:620px){
   .org .owners{flex-direction:row!important;gap:14px!important;align-items:flex-start}
@@ -488,14 +498,15 @@ footer.site-footer .ft-bottom ul{display:flex;flex-wrap:wrap;gap:22px;list-style
           <li class="owner"><figure><img decoding="async" loading="lazy" src="images/assets/822e03d8db02.webp" alt="Reuven Bookstein" width="280" height="280"><details class="bio"><summary aria-label="Read more about Reuven Bookstein"><span>Read More</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></summary><div class="bio-text"><p>Reuven brings more than 30 years of experience in scientific instrumentation and extensive connections across key industries. He co-founded MRC in 1989 and built it into an international group, acquiring Munro and Meteo-Tech Ltd and uniting them with MRC. He leads MRC Group as its Chief Executive Officer. He holds a B.A. in Economics and Business Management from Tel Aviv University and is a qualified practical electronics engineer. He completed directors’ training at the Hebrew University of Jerusalem and corporate valuation training at Bar-Ilan University.</p></div></details></figure><div class="cap"><strong>Reuven Bookstein, <span class="deg">B.A.</span></strong><span>Chief Executive Officer, Director and Founder</span></div></li>
           <li class="owner" data-node="coo"><figure><img decoding="async" loading="lazy" src="images/assets/446a3690b9d1.webp" alt="Moshe Rachmanov" width="280" height="280"><details class="bio"><summary aria-label="Read more about Moshe Rachmanov"><span>Read More</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></summary><div class="bio-text"><p>Moshe oversees the group's customer relationships in Israel and internationally, and manages the logistics of importing and exporting products across the group's companies, ensuring reliable supply to customers worldwide. Moshe is a qualified practical electronics engineer.</p></div></details></figure><div class="cap"><strong>Moshe Rachmanov, <span class="deg">Practical Eng.</span></strong><span>Chief Operating Officer, Director and Founder</span></div></li>
         </ul>
+        <ul class="cto-row">
+          <li class="exec cto-exec" data-node="cto">
+            <figure><img decoding="async" loading="lazy" src="images/assets/8892145df0a6.webp" alt="Simon Jini" width="280" height="280"><details class="bio"><summary aria-label="Read more about Simon Jini"><span>Read More</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></summary><div class="bio-text"><p>Simon brings more than ten years of experience in the scientific field, with extensive knowledge of analytical equipment and hands-on experience in industry. He leads automation across the group and holds an M.Sc. in Biochemistry from the Weizmann Institute of Science.</p></div></details></figure><div class="cap"><strong>Simon Jini, <span class="deg" lang="en" dir="ltr">M.Sc.</span></strong><span>Chief Technology Officer</span></div><div class="co-bar">MRC Ltd</div>
+          </li>
+        </ul>
         <ul class="cols">
           <li class="col meteo">
             <ul class="execs"><li class="exec"><figure><img decoding="async" loading="lazy" src="images/team/denis-kochuk.webp" alt="Denis Kochuk" width="448" height="560"></figure><div class="cap"><strong>Denis Kochuk, <span class="deg" lang="en" dir="ltr">B.Sc.</span></strong><span>Vice President of Engineering</span></div></li><li class="exec"><figure><span class="ini ph" role="img" aria-label="Alona Aryeh"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="4.2"/><path d="M3.5 21c.8-4.6 4.2-7.2 8.5-7.2s7.7 2.6 8.5 7.2z"/></svg></span></figure><div class="cap"><strong>Alona Aryeh</strong><span>Vice President of Meteorology</span></div></li></ul>
             <div class="co-bar">Meteo-Tech Ltd</div>
-          </li>
-          <li class="col mrc">
-            <ul class="execs"><li class="exec" data-node="cto"><figure><img decoding="async" loading="lazy" src="images/assets/8892145df0a6.webp" alt="Simon Jini" width="280" height="280"><details class="bio"><summary aria-label="Read more about Simon Jini"><span>Read More</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></summary><div class="bio-text"><p>Simon brings more than ten years of experience in the scientific field, with extensive knowledge of analytical equipment and hands-on experience in industry. He leads automation across the group and holds an M.Sc. in Biochemistry from the Weizmann Institute of Science.</p></div></details></figure><div class="cap"><strong>Simon Jini, <span class="deg" lang="en" dir="ltr">M.Sc.</span></strong><span>Chief Technology Officer</span></div></li></ul>
-            <div class="co-bar">MRC Ltd</div>
           </li>
           <li class="col munro">
             <ul class="execs"><li class="exec"><figure><img src="images/team/john-adams-2025.webp" alt="John Adams" width="420" height="525" loading="lazy" decoding="async"></figure><div class="cap"><strong>John Adams, <span class="deg" lang="en" dir="ltr">BEng</span></strong><span>Vice President</span></div></li><li class="exec"><figure><img src="images/team/tawanda-singizi.webp" alt="Tawanda Singizi" width="448" height="560" loading="lazy" decoding="async"></figure><div class="cap"><strong>Tawanda Singizi, <span class="deg" lang="en" dir="ltr">Grad.</span></strong><span>Quality Manager</span></div></li></ul>
