@@ -336,10 +336,14 @@ footer.site-footer .ft-bottom ul{display:flex;flex-wrap:wrap;gap:22px;list-style
 .org .col.meteo,.org .col.munro{grid-column:span 1}
 .org .cols::before{left:12%;right:12%}
 .org .cto-row{display:flex;justify-content:center;position:relative;padding:40px 0 36px}
-.org .cto-row::after{content:"";position:absolute;left:50%;bottom:0;width:2px;height:36px;background:var(--ln)}
+.org .cto-row::before{content:"";position:absolute;top:0;left:12%;width:38%;height:100%;border-left:2px solid var(--ln);border-top:2px solid var(--ln)}
+.org .cto-row::after{content:"";position:absolute;top:0;right:12%;width:38%;height:100%;border-right:2px solid var(--ln);border-top:2px solid var(--ln)}
 .org .cto-row .cto-exec{width:230px;--c:var(--mrc)}
-.org .cto-row .cto-exec::before{display:none}
 .org .cto-row .cap strong{font-size:1.08rem}
+@media (min-width:1001px){
+  .org .col .execs{grid-auto-columns:max-content;justify-content:center}
+  .org .col .exec{width:190px}
+}
 .org .ini.ph{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#fff),color-mix(in srgb,var(--c) 55%,#fff))}
 .org .ini.ph svg{width:46%;height:auto;fill:rgba(255,255,255,.92)}
 .cap .deg{font-weight:600;color:#2A8DB4;font-size:.85em}
@@ -418,7 +422,7 @@ footer.site-footer .ft-bottom ul{display:flex;flex-wrap:wrap;gap:22px;list-style
   .org .cols::before,.org .exec::before,.org .owners::after{display:none!important}
   .org .owners{padding-bottom:36px!important}
   .org .cto-row{padding:24px 0!important}
-  .org .cto-row::after{display:none!important}
+  .org .cto-row::before,.org .cto-row::after{display:none!important}
 }
 @media (max-width:620px){
   .org .owners{flex-direction:row!important;gap:14px!important;align-items:flex-start}
@@ -454,11 +458,6 @@ footer.site-footer .ft-bottom ul{display:flex;flex-wrap:wrap;gap:22px;list-style
 .ft-soc a:hover{background:#2A8DB4}
 .ft-soc svg{width:18px;height:18px;fill:#fff}
 
-/* 5-column senior row */
-.org .cols{grid-template-columns:repeat(5,minmax(0,1fr))}
-.org .col.mrc{grid-column:span 1}
-.org .cols::before{left:calc((100% - 80px)/10);right:calc((100% - 80px)/10)}
-@media (max-width:1000px){.org .col.mrc .execs{grid-template-columns:minmax(0,240px)!important;justify-content:center}}
 </style>
 </head>
 <body>
