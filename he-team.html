@@ -436,15 +436,18 @@ html[dir="rtl"] .menu-btn{margin-left:0;margin-right:auto}
 /* team mobile */
 .org{--meteo:#2E7D32}
 @media (max-width:1000px){
-  .org .cols{grid-template-columns:1fr!important;gap:36px;padding-top:0}
+  .org .cols{grid-template-columns:1fr!important;gap:36px;padding-top:28px!important}
   .org .col.meteo,.org .col.mrc,.org .col.munro{grid-column:auto!important}
   .org .execs{grid-auto-flow:row!important;grid-template-columns:repeat(2,minmax(0,180px))!important;justify-content:center;gap:16px}
   .org .col .execs{margin-bottom:16px}
-  .org .cols::before,.org .exec::before,.org .owners::after{display:none!important}
+  .org .exec::before{display:none!important}
+  .org .owners::after{height:36px}
   .org .owners{padding-bottom:36px!important}
   .org .cto-row{padding:24px 0!important}
   .org .cto-row::before,.org .cto-row::after{display:none!important}
   .org .cto-row .cto-exec{width:180px!important}
+  .org .cto-row .cto-exec::before{display:block!important;top:-24px;height:24px}
+  .org .cols::before{display:block!important;left:50%;right:auto;width:2px;height:28px;background:var(--ln)}
 }
 @media (max-width:620px){
   .org .owners{flex-direction:row!important;gap:14px!important;align-items:flex-start}
