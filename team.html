@@ -417,12 +417,13 @@ footer.site-footer .ft-bottom ul{display:flex;flex-wrap:wrap;gap:22px;list-style
 @media (max-width:1000px){
   .org .cols{grid-template-columns:1fr!important;gap:36px;padding-top:0}
   .org .col.meteo,.org .col.mrc,.org .col.munro{grid-column:auto!important}
-  .org .execs{grid-auto-flow:row!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px}
+  .org .execs{grid-auto-flow:row!important;grid-template-columns:repeat(2,minmax(0,180px))!important;justify-content:center;gap:16px}
   .org .col .execs{margin-bottom:16px}
   .org .cols::before,.org .exec::before,.org .owners::after{display:none!important}
   .org .owners{padding-bottom:36px!important}
   .org .cto-row{padding:24px 0!important}
   .org .cto-row::before,.org .cto-row::after{display:none!important}
+  .org .cto-row .cto-exec{width:180px!important}
 }
 @media (max-width:620px){
   .org .owners{flex-direction:row!important;gap:14px!important;align-items:flex-start}
